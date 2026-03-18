@@ -44,7 +44,7 @@ export default function MedicineUpload() {
     formData.append("image", file);
 
     try {
-      const response = await fetch("http://localhost:5000/api/ocr/scan", {
+      const response = await fetch("/api/ocr/scan", {
         method: "POST",
         body: formData,
       });
